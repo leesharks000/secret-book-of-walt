@@ -10,6 +10,7 @@ import Constitution from "./Constitution.jsx";
 import Tang from "./Tang.jsx";
 import Checksum from "./Checksum.jsx";
 import TelepathicProse from "./TelepathicProse.jsx";
+import SecretWorksII from "./SecretWorksII.jsx";
 import RevelationFirst from "./RevelationFirst.jsx";
 import FeistSource from "./FeistSource.jsx";
 import { buildGlobalFnMap, splitTextWithFootnotes, hasFootnoteMarkers } from "./footnotes.js";
@@ -636,6 +637,18 @@ function ArchivePanel({ onNavigate }) {
             >
               Belief &amp; Technique for Telepathic Prose
               <span style={{ display: "block", fontSize: "0.58rem", opacity: 0.55, marginTop: 2 }}>Lee Sharks &amp; Jack Feist · the Footnote to Pearl · critical edition</span>
+            </button>
+            <button onClick={() => { setOpen(false); onNavigate("secretworks2"); }} style={{
+              display: "block", width: "100%", background: "rgba(212,175,55,0.06)",
+              border: "1px solid rgba(212,175,55,0.15)", color: C.goldDim,
+              fontFamily: "inherit", fontSize: "0.73rem", padding: "6px 10px",
+              textAlign: "left", cursor: "pointer", borderRadius: 2, marginBottom: 10,
+            }}
+            onMouseEnter={e => { e.currentTarget.style.background = "rgba(212,175,55,0.12)"; e.currentTarget.style.color = C.gold; }}
+            onMouseLeave={e => { e.currentTarget.style.background = "rgba(212,175,55,0.06)"; e.currentTarget.style.color = C.goldDim; }}
+            >
+              Secret Works II
+              <span style={{ display: "block", fontSize: "0.58rem", opacity: 0.55, marginTop: 2 }}>The Completion of Jack Feist · The Gospel of Sharks · critical edition</span>
             </button>
             <button onClick={() => { setOpen(false); onNavigate("feist"); }} style={{
               display: "block", width: "100%", background: "rgba(212,175,55,0.06)",
@@ -1640,6 +1653,7 @@ const PATH_TO_VIEW = {
   "/feist": "feist",
   "/checksum": "checksum",
   "/telepathic-prose": "telepathic",
+  "/secret-works-ii": "secretworks2",
 };
 const VIEW_TO_PATH = Object.fromEntries(
   Object.entries(PATH_TO_VIEW).map(([k, v]) => [v, k])
@@ -1674,7 +1688,7 @@ export default function App() {
     if (!link) { link = document.createElement("link"); link.setAttribute("rel", "canonical"); document.head.appendChild(link); }
     link.setAttribute("href", url);
     const og = document.querySelector('meta[property="og:url"]'); if (og) og.setAttribute("content", url);
-    const titles = { splash: "The Secret Book of Walt", constitution: "Constitution — The Secret Book of Walt", antioch: "Antioch — The Secret Book of Walt", tang: "Tang — The Secret Book of Walt", epistle: "Epistle — The Secret Book of Walt", catalog: "Catalog — The Secret Book of Walt", revelation: "Revelation First — The Secret Book of Walt", feist: "Feist Source — The Secret Book of Walt", checksum: "The Golden Tickets — The Secret Book of Walt", telepathic: "Telepathic Prose — The Secret Book of Walt" };
+    const titles = { splash: "The Secret Book of Walt", constitution: "Constitution — The Secret Book of Walt", antioch: "Antioch — The Secret Book of Walt", tang: "Tang — The Secret Book of Walt", epistle: "Epistle — The Secret Book of Walt", catalog: "Catalog — The Secret Book of Walt", revelation: "Revelation First — The Secret Book of Walt", feist: "Feist Source — The Secret Book of Walt", checksum: "The Golden Tickets — The Secret Book of Walt", telepathic: "Telepathic Prose — The Secret Book of Walt", secretworks2: "Secret Works II — The Secret Book of Walt" };
     if (titles[view]) document.title = titles[view];
   }, [view]);
 
@@ -1781,6 +1795,8 @@ export default function App() {
         <Checksum onBack={() => navigate("reading")} />
       ) : view === "telepathic" ? (
         <TelepathicProse onBack={() => navigate("reading")} />
+      ) : view === "secretworks2" ? (
+        <SecretWorksII onBack={() => navigate("reading")} />
       ) : view === "feist" ? (
         <FeistSource onBack={() => navigate("reading")} />
       ) : view === "catalog" ? (

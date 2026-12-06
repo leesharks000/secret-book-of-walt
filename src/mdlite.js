@@ -1,4 +1,4 @@
-// The markdown the archive's deposits use, as HTML: headings, rules, tables, lists, numbered items with their numbers
+// The markdown the archive's deposits use, as HTML: headings, rules, fenced blocks, tables, lists, numbered items with their numbers
 // kept as written, quotations and paragraphs; inline **bold**, *italic*, `code` and [text](url). Shared by the
 // /telepathic-prose page in the browser and by scripts/prerender.mjs, so the served text and the app's text are one.
 // The text is escaped first; nothing in it is altered.
@@ -30,6 +30,11 @@ export function mdToHtml(md) {
       const n = m[1].length, t = m[2].trim();
       out.push(`<h${n}${id(hid(t))}>${inline(t)}</h${n}>`); i++; continue;
     }
+    if (/^```/.test(l)) {
+      const f = []; i++;
+      while (i < lines.length && !/^```/.test(lines[i])) f.push(lines[i++]);
+      i++; out.push(`<pre><code>${esc(f.join("\n"))}</code></pre>`); continue;
+    }
     if (/^-{3,}\s*$/.test(l)) { out.push("<hr>"); i++; continue; }
     if (/^\|/.test(l)) {
       const rows = [];
@@ -53,7 +58,7 @@ export function mdToHtml(md) {
       out.push(`<p class="num"${id("i" + m[1])}><span class="n">${m[1]}. </span>${inline(m[2])}</p>`); i++; continue;
     }
     const p = [];
-    while (i < lines.length && lines[i].trim() && !/^(#{1,4}\s|-{3,}\s*$|\||\s*-\s|>|\d+\.\s)/.test(lines[i])) p.push(lines[i++]);
+    while (i < lines.length && lines[i].trim() && !/^(#{1,4}\s|-{3,}\s*$|```|\||\s*-\s|>|\d+\.\s)/.test(lines[i])) p.push(lines[i++]);
     out.push(`<p>${p.map(inline).join("<br>")}</p>`);
   }
   return out.join("\n");

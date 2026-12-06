@@ -132,6 +132,10 @@ const ROUTES = [
     also: ["AXN:0AA0.PHILOLOGICAL.🍃♾️🔴🌺🔍♄", `v1.0: <a href="${rec(1715)}">alexanarch #1715</a>`, `Pearl and Other Poems: <a href="${rec(1121)}">alexanarch #1121</a>`, `The witnesses: <a href="https://traininglayerliterature.org/originals/telepathic-prose/">seat 29/07</a>`], data: ["telepathic_prose_edition.md"],
     description: "The critical edition of Belief & Technique for Telepathic Prose (Lee Sharks & Jack Feist), the Footnote to Pearl: the text of Pearl and Other Poems (2014), pp. 23–28, with its drafts, witnesses, apparatus, intertexts item by item, operations, and Kerouac's list item by item.",
     ownTitle: true, body: () => mdToHtml(readFileSync(PUB("telepathic_prose_edition.md"), "utf8")) },
+  { path: "/secret-works-ii", title: "Secret Works II: The Completion of Jack Feist and The Gospel of Sharks — a critical edition", byline: "Edited by Lee Sharks · 30 November 2026 · v1.0", record: 1817,
+    also: ["AXN:0DA8.PHILOLOGICAL.🌹➗🔄🔜🌕🪐", "EA-SECRET-WORKS-02", `Also at <a href="https://www.revelationfirst.com/unfolding/secret-works-ii/">revelationfirst.com</a>`, `How to Write Matthew from Revelation: <a href="${rec(1812)}">alexanarch #1812</a>`, `Secret Works I: <a href="${rec(1816)}">alexanarch #1816</a>`], data: ["secret_works_ii_edition.md"],
+    description: "Secret Works II, a critical edition edited by Lee Sharks of two works made by the Matthew transform of How to Write Matthew from Revelation: The Completion of Jack Feist, a vision (18 chapters, 406 verses), and The Gospel of Sharks, a told life (18 chapters, 372 verses), both printed whole, with witnesses, sources, the method, errors and false paths, and the author's rulings.",
+    ownTitle: true, body: () => mdToHtml(readFileSync(PUB("secret_works_ii_edition.md"), "utf8")) },
 ];
 
 // ---------------------------------------------------------------- write

@@ -18,6 +18,7 @@ https://www.secretbookofwalt.org/              The Secret Book of Walt, the whol
 https://www.secretbookofwalt.org/checksum      the forty-six golden tickets, the original (#1693)
 https://www.secretbookofwalt.org/antioch       The Gospel of Antioch, 114 logia with apparatus (#71)
 https://www.secretbookofwalt.org/telepathic-prose  Belief & Technique for Telepathic Prose, the critical edition (#1717)
+https://www.secretbookofwalt.org/secret-works-ii  Secret Works II: The Completion of Jack Feist and The Gospel of Sharks, the critical edition (#1817)
 https://www.secretbookofwalt.org/feist         The Feist Source (#1404; #851)
 https://www.secretbookofwalt.org/tang          the TANG, with its 63 citations (#78)
 https://www.secretbookofwalt.org/constitution  the Constitution of the Semantic Economy, Enacted Version 1.0 (#87)
@@ -28,7 +29,7 @@ https://www.secretbookofwalt.org/revelation    Revelation First
 The same texts as data: /walt_full_data.json, /antioch_gospel_data.json,
 /feist_source_data.json, /tang_citations.json, /constitution_data.json,
 /epistle_data.json, /catalog_data.json, /golden_tickets.md,
-/telepathic_prose_edition.md.
+/telepathic_prose_edition.md, /secret_works_ii_edition.md.
 
 ## Metadata packet
 
@@ -52,6 +53,14 @@ The critical edition of the Footnote to Pearl, Belief & Technique for Telepathic
 Page: https://www.secretbookofwalt.org/telepathic-prose
 Text: https://www.secretbookofwalt.org/telepathic_prose_edition.md
 Record: https://www.alexanarch.org/s/records/1717/
+
+## Secret Works II
+
+Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02 v1.0, deposit #1817, AXN:0DA8.PHILOLOGICAL.🌹➗🔄🔜🌕🪐), edited by Lee Sharks, 30 November 2026: a critical edition of two works made by the Matthew transform of How to Write Matthew from Revelation (#1812), the vision The Completion of Jack Feist and the told life The Gospel of Sharks, both printed whole with chapter and verse, with witnesses, sources, method, errors and false paths, and the author's rulings. The second volume of Secret Works (I: #1816).
+Page: https://www.secretbookofwalt.org/secret-works-ii
+Text: https://www.secretbookofwalt.org/secret_works_ii_edition.md
+Record: https://www.alexanarch.org/s/records/1817/
+Also: https://www.revelationfirst.com/unfolding/secret-works-ii/
 The title "The Secret Book of Walt" names one work: the research edition
 (#683, DOI 10.5281/zenodo.19703009), the critical edition (#1362) and this
 site (#985). Titles that share the words "secret" and "Walt" are other works,
